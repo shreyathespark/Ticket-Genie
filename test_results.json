@@ -1,0 +1,202 @@
+[
+  {
+    "ticket_id": "TEST-001",
+    "input_text": "PO approval is stuck in pending for the last 3 days",
+    "cleaned_text": "po approval is stuck in pending for the last 3 days",
+    "predicted_module": "Web Approval",
+    "priority": "High",
+    "routing_suggestion": "IT Web Services Team"
+  },
+  {
+    "ticket_id": "TEST-002",
+    "input_text": "Payroll salary calculation shows wrong overtime amount",
+    "cleaned_text": "payroll salary calculation shows wrong overtime amount",
+    "predicted_module": "Payroll",
+    "priority": "High",
+    "routing_suggestion": "HR & Payroll Team"
+  },
+  {
+    "ticket_id": "TEST-003",
+    "input_text": "QC inspection report not generating for batch #4421",
+    "cleaned_text": "qc inspection report not generating for batch 4421",
+    "predicted_module": "Paper DSales",
+    "priority": "Medium",
+    "routing_suggestion": "Paper Domestic Sales Team"
+  },
+  {
+    "ticket_id": "TEST-004",
+    "input_text": "Web Approval screen is blank after login",
+    "cleaned_text": "web approval screen is blank after login",
+    "predicted_module": "Web Approval",
+    "priority": "Medium",
+    "routing_suggestion": "IT Web Services Team"
+  },
+  {
+    "ticket_id": "TEST-005",
+    "input_text": "Inventory stock count mismatch between system and warehouse",
+    "cleaned_text": "inventory stock count mismatch between system and warehouse",
+    "predicted_module": "Invy",
+    "priority": "High",
+    "routing_suggestion": "Inventory / Stores Team"
+  },
+  {
+    "ticket_id": "TEST-006",
+    "input_text": "FA module - journal entry posting gives error 500",
+    "cleaned_text": "fa module journal entry posting gives error 500",
+    "predicted_module": "FA",
+    "priority": "High",
+    "routing_suggestion": "Finance & Accounts Team"
+  },
+  {
+    "ticket_id": "TEST-007",
+    "input_text": "Sales return is not working for Paper Division 04",
+    "cleaned_text": "sales return is not working for paper division 04",
+    "predicted_module": "Paper DSales",
+    "priority": "High",
+    "routing_suggestion": "Paper Domestic Sales Team"
+  },
+  {
+    "ticket_id": "TEST-008",
+    "input_text": "MIS daily report columns are misaligned in PDF export",
+    "cleaned_text": "mis daily report columns are misaligned in pdf export",
+    "predicted_module": "MIS",
+    "priority": "Medium",
+    "routing_suggestion": "MIS & Reporting Team"
+  },
+  {
+    "ticket_id": "TEST-009",
+    "input_text": "System is completely down, nobody can access ERP",
+    "cleaned_text": "system is completely down nobody can access erp",
+    "predicted_module": "Payroll",
+    "priority": "Urgent",
+    "routing_suggestion": "HR & Payroll Team"
+  },
+  {
+    "ticket_id": "TEST-010",
+    "input_text": "E-Invoice generation failing with GST portal timeout",
+    "cleaned_text": "e invoice generation failing with gst portal timeout",
+    "predicted_module": "Other",
+    "priority": "High",
+    "routing_suggestion": "General Support Queue — Manual Review Required"
+  },
+  {
+    "ticket_id": "TEST-011",
+    "input_text": "Raw material inspection pending list not showing new entries",
+    "cleaned_text": "raw material inspection pending list not showing new entries",
+    "predicted_module": "RMI",
+    "priority": "Medium",
+    "routing_suggestion": "Raw Material Inspection Team"
+  },
+  {
+    "ticket_id": "TEST-012",
+    "input_text": "Scrap sales voucher amount does not match ledger total",
+    "cleaned_text": "scrap sales voucher amount does not match ledger total",
+    "predicted_module": "FA",
+    "priority": "Medium",
+    "routing_suggestion": "Finance & Accounts Team"
+  },
+  {
+    "ticket_id": "TEST-013",
+    "input_text": "Employee master export to Excel is missing phone numbers",
+    "cleaned_text": "employee master export to excel is missing phone numbers",
+    "predicted_module": "Payroll",
+    "priority": "High",
+    "routing_suggestion": "HR & Payroll Team"
+  },
+  {
+    "ticket_id": "TEST-014",
+    "input_text": "Auto PO creation not picking correct supplier from ASL",
+    "cleaned_text": "auto po creation not picking correct supplier from asl",
+    "predicted_module": "PO",
+    "priority": "Medium",
+    "routing_suggestion": "Procurement Team"
+  },
+  {
+    "ticket_id": "TEST-015",
+    "input_text": "Crystal report print options missing in new EXE update",
+    "cleaned_text": "crystal report print options missing in new exe update",
+    "predicted_module": "FA",
+    "priority": "High",
+    "routing_suggestion": "Finance & Accounts Team"
+  },
+  {
+    "ticket_id": "TEST-016",
+    "input_text": "User rights screen does not save changes after clicking apply",
+    "cleaned_text": "user rights screen does not save changes after clicking apply",
+    "predicted_module": "FA",
+    "priority": "Medium",
+    "routing_suggestion": "Finance & Accounts Team"
+  },
+  {
+    "ticket_id": "TEST-017",
+    "input_text": "Power consumption report shows negative values for Unit 3",
+    "cleaned_text": "power consumption report shows negative values for unit 3",
+    "predicted_module": "Other",
+    "priority": "Medium",
+    "routing_suggestion": "General Support Queue — Manual Review Required"
+  },
+  {
+    "ticket_id": "TEST-018",
+    "input_text": "HT Sales invoice number sequence has a gap",
+    "cleaned_text": "ht sales invoice number sequence has a gap",
+    "predicted_module": "Domestic Sales",
+    "priority": "Medium",
+    "routing_suggestion": "Domestic Sales Team"
+  },
+  {
+    "ticket_id": "TEST-019",
+    "input_text": "Canteen meal deduction not reflecting in payslip",
+    "cleaned_text": "canteen meal deduction not reflecting in payslip",
+    "predicted_module": "Payroll",
+    "priority": "Medium",
+    "routing_suggestion": "HR & Payroll Team"
+  },
+  {
+    "ticket_id": "TEST-020",
+    "input_text": "SPG production log entry form is very slow to load",
+    "cleaned_text": "spg production log entry form is very slow to load",
+    "predicted_module": "SPG",
+    "priority": "Medium",
+    "routing_suggestion": "SPG Operations Team"
+  },
+  {
+    "ticket_id": "TEST-021",
+    "input_text": "MMS maintenance schedule alert emails not being sent",
+    "cleaned_text": "mms maintenance schedule alert emails not being sent",
+    "predicted_module": "MMS",
+    "priority": "Medium",
+    "routing_suggestion": "Maintenance Management Team"
+  },
+  {
+    "ticket_id": "TEST-022",
+    "input_text": "Depot sales order status stuck at 'Processing'",
+    "cleaned_text": "depot sales order status stuck at processing",
+    "predicted_module": "Paper DSales",
+    "priority": "High",
+    "routing_suggestion": "Paper Domestic Sales Team"
+  },
+  {
+    "ticket_id": "TEST-023",
+    "input_text": "Domestic sales tax calculation wrong for interstate orders",
+    "cleaned_text": "domestic sales tax calculation wrong for interstate orders",
+    "predicted_module": "Other",
+    "priority": "High",
+    "routing_suggestion": "General Support Queue — Manual Review Required"
+  },
+  {
+    "ticket_id": "TEST-024",
+    "input_text": "Weaving yarn inventory shows duplicate item codes",
+    "cleaned_text": "weaving yarn inventory shows duplicate item codes",
+    "predicted_module": "Invy",
+    "priority": "Medium",
+    "routing_suggestion": "Inventory / Stores Team"
+  },
+  {
+    "ticket_id": "TEST-025",
+    "input_text": "Purchase order amendment history not visible to approver",
+    "cleaned_text": "purchase order amendment history not visible to approver",
+    "predicted_module": "PO",
+    "priority": "Medium",
+    "routing_suggestion": "Procurement Team"
+  }
+]
