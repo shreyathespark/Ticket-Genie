@@ -46,7 +46,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
 .btn-login:hover { transform: translateY(-2px); box-shadow: 0 4px 15px rgba(99,102,241,0.4); }
 
 /* --- MAIN APP --- */
-.app{max-width:1100px;margin:0 auto;padding:2rem 1.5rem; display: none;} /* Hidden by default */
+.app{max-width:1100px;margin:0 auto;padding:2rem 1.5rem; display: none;}
 .header{text-align:center;margin-bottom:3rem;position:relative}
 .header::before{content:'';position:absolute;top:-60px;left:50%;transform:translateX(-50%);width:400px;height:400px;background:radial-gradient(circle,rgba(99,102,241,.08),transparent 70%);pointer-events:none}
 .logo{display:inline-flex;align-items:center;gap:.75rem;margin-bottom:1rem}
@@ -57,52 +57,28 @@ h1{font-size:2rem;font-weight:800;background:var(--gradient);-webkit-background-
 .user-info button { background: none; border: none; color: var(--accent2); cursor: pointer; text-decoration: underline; margin-left: 10px; }
 
 .card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.8rem;margin-bottom:1.5rem;box-shadow:var(--glow);transition:border-color .3s}
-.card:hover{border-color:var(--accent)}
-.card-title{font-size:1.1rem;font-weight:600;margin-bottom:1.2rem;display:flex;align-items:center;gap:.5rem}
-textarea{width:100%;background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:1rem;color:var(--text);font-family:inherit;font-size:.9rem;resize:vertical;min-height:100px;transition:border-color .3s}
-textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(99,102,241,.15)}
-textarea::placeholder{color:var(--text-dim)}
+.card-title{font-size:1.1rem;font-weight:600;margin-bottom:1.2rem;display:flex;align-items:center;justify-content:space-between; gap:.5rem}
 
 .btn-row{display:flex;gap:.75rem;margin-top:1rem;flex-wrap:wrap}
 .btn{padding:.7rem 1.5rem;border-radius:10px;font-weight:600;font-size:.9rem;cursor:pointer;border:none;transition:all .25s;font-family:inherit}
 .btn-primary{background:var(--gradient);color:#fff;box-shadow:0 4px 15px rgba(99,102,241,.35)}
 .btn-primary:hover{transform:translateY(-2px);box-shadow:0 6px 25px rgba(99,102,241,.45)}
-.btn-secondary{background:var(--surface2);color:var(--text);border:1px solid var(--border)}
-.btn-secondary:hover{border-color:var(--accent)}
-.btn:disabled{opacity:.5;cursor:not-allowed;transform:none!important}
 
-.results{display:none;animation:fadeUp .5s ease}
-@keyframes fadeUp{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
-.result-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1rem}
-.result-item{background:var(--surface2);border-radius:12px;padding:1.2rem;border-left:3px solid var(--accent)}
-.result-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.05em;color:var(--text-dim);margin-bottom:.3rem}
-.result-value{font-size:1.05rem;font-weight:600}
+/* Lists */
+.ticket-list { display: flex; flex-direction: column; gap: 1rem; }
+.ticket-item { background: var(--surface2); border: 1px solid var(--border); border-radius: 12px; padding: 1.2rem; display: flex; justify-content: space-between; align-items: center; }
+.ticket-info h4 { font-size: 1rem; margin-bottom: 0.3rem; }
+.ticket-info p { font-size: 0.85rem; color: var(--text-dim); }
+.ticket-meta { text-align: right; }
 
-.priority-badge{display:inline-block;padding:.25rem .7rem;border-radius:20px;font-size:.8rem;font-weight:600}
+.priority-badge{display:inline-block;padding:.25rem .7rem;border-radius:20px;font-size:.8rem;font-weight:600; margin-top: 0.5rem;}
 .priority-Urgent{background:rgba(244,63,94,.15);color:var(--urgent);border:1px solid rgba(244,63,94,.3)}
 .priority-High{background:rgba(239,68,68,.15);color:var(--danger);border:1px solid rgba(239,68,68,.3)}
 .priority-Medium{background:rgba(245,158,11,.15);color:var(--warning);border:1px solid rgba(245,158,11,.3)}
 .priority-Low{background:rgba(16,185,129,.15);color:var(--success);border:1px solid rgba(16,185,129,.3)}
 
-.pipeline{display:flex;align-items:center;justify-content:center;gap:.3rem;margin:2rem 0;flex-wrap:wrap}
-.pipe-step{background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:.6rem 1rem;font-size:.8rem;font-weight:500;transition:all .4s;position:relative}
-.pipe-step.active{border-color:var(--accent);background:rgba(99,102,241,.1);color:var(--accent2);box-shadow:0 0 15px rgba(99,102,241,.2)}
-.pipe-arrow{color:var(--text-dim);font-size:1rem}
-
-.status{text-align:center;margin-top:1.5rem;padding:.6rem;border-radius:8px;font-size:.85rem;display:none}
-.status.error{display:block;background:rgba(239,68,68,.1);color:var(--danger);border:1px solid rgba(239,68,68,.2)}
-.status.info{display:block;background:rgba(99,102,241,.1);color:var(--accent2);border:1px solid rgba(99,102,241,.2)}
-
-.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-bottom:1.5rem}
-.stat{text-align:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:1rem}
-.stat-value{font-size:1.6rem;font-weight:800;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.stat-label{font-size:.7rem;color:var(--text-dim);text-transform:uppercase;letter-spacing:.05em;margin-top:.2rem}
-
-.history-item{background:var(--surface2);border-radius:10px;padding:1rem;margin-top:.75rem;border-left:3px solid var(--border);transition:all .3s}
-.history-item:hover{border-left-color:var(--accent)}
-.history-text{font-size:.85rem;color:var(--text-dim);margin-bottom:.4rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.history-tags{display:flex;gap:.5rem;flex-wrap:wrap}
-.tag{padding:.15rem .5rem;border-radius:6px;font-size:.7rem;font-weight:500;background:rgba(99,102,241,.1);color:var(--accent2)}
+/* Hidden elements */
+#managerDashboard, #departmentDashboard { display: none; }
 </style>
 </head>
 <body>
@@ -112,9 +88,9 @@ textarea::placeholder{color:var(--text-dim)}
   <div class="login-box">
     <div style="font-size: 3rem; margin-bottom: 1rem;">&#x1f3ab;</div>
     <h2>TicketGenie Portal</h2>
-    <p>Authorized Personnel Only</p>
+    <p>Agentic AI Authorization</p>
     <div id="loginError">Invalid credentials</div>
-    <input type="email" id="username" class="login-input" placeholder="Email Address" autocomplete="off">
+    <input type="email" id="username" class="login-input" placeholder="Firebase Email" autocomplete="off">
     <input type="password" id="password" class="login-input" placeholder="Password" autocomplete="off">
     <button class="btn-login" onclick="login()">Secure Login</button>
   </div>
@@ -122,69 +98,50 @@ textarea::placeholder{color:var(--text-dim)}
 
 <!-- MAIN APP -->
 <div class="app" id="mainApp">
-  <!-- Header -->
   <div class="header">
-    <div class="user-info">Logged in as: <strong id="loggedUser">Manager</strong> <button onclick="logout()">Logout</button></div>
+    <div class="user-info">Logged in as: <strong id="loggedUser">User</strong> <button onclick="logout()">Logout</button></div>
     <div class="logo">
       <div class="logo-icon">&#x1f3ab;</div>
       <div><h1>TicketGenie</h1><p class="subtitle">Agentic AI Ticket Router</p></div>
     </div>
   </div>
 
-  <!-- Stats -->
-  <div class="stats-row">
-    <div class="stat"><div class="stat-value" id="statTotal">0</div><div class="stat-label">Classified</div></div>
-    <div class="stat"><div class="stat-value" id="statAccuracy">70%</div><div class="stat-label">Model Accuracy</div></div>
-    <div class="stat"><div class="stat-value" id="statClasses">16</div><div class="stat-label">Categories</div></div>
-    <div class="stat"><div class="stat-value" id="statAvgTime">-</div><div class="stat-label">Avg Response</div></div>
-  </div>
-
-  <!-- Pipeline Visual -->
-  <div class="pipeline">
-    <div class="pipe-step" id="step1">&#9993; Raw Ticket</div>
-    <span class="pipe-arrow">&#8594;</span>
-    <div class="pipe-step" id="step2">&#128270; Text Cleanup</div>
-    <span class="pipe-arrow">&#8594;</span>
-    <div class="pipe-step" id="step3">&#9881; TF-IDF Vectorize</div>
-    <span class="pipe-arrow">&#8594;</span>
-    <div class="pipe-step" id="step4">&#129302; ML Classify</div>
-    <span class="pipe-arrow">&#8594;</span>
-    <div class="pipe-step" id="step5">&#128203; Route &amp; Assign</div>
-  </div>
-
-  <!-- Input Card -->
-  <div class="card">
-    <div class="card-title">&#128221; Enter Ticket Description</div>
-    <textarea id="ticketInput" placeholder="Paste or type your support ticket here...&#10;&#10;Example: PO approval is stuck in pending for the last 3 days"></textarea>
-    <div class="btn-row">
-      <button class="btn btn-primary" id="classifyBtn" onclick="classifyTicket()">Classify Ticket</button>
-      <button class="btn btn-secondary" onclick="loadSample()">Load Sample</button>
-      <button class="btn btn-secondary" onclick="clearAll()">Clear</button>
-    </div>
-    <div class="status" id="statusBar"></div>
-  </div>
-
-  <!-- Results Card -->
-  <div class="card results" id="resultsCard">
-    <div class="card-title">&#128640; Classification Results</div>
-    <div class="result-grid">
-      <div class="result-item"><div class="result-label">Predicted Module</div><div class="result-value" id="resModule">-</div></div>
-      <div class="result-item"><div class="result-label">Priority Level</div><div class="result-value" id="resPriority">-</div></div>
-      <div class="result-item"><div class="result-label">Suggested Team</div><div class="result-value" id="resRouting">-</div></div>
-      <div class="result-item"><div class="result-label">Response Time</div><div class="result-value" id="resTime">-</div></div>
+  <!-- MANAGER DASHBOARD -->
+  <div id="managerDashboard">
+    <div class="card">
+      <div class="card-title">
+        <span>&#128229; Manager Inbox</span>
+        <button class="btn btn-primary" onclick="routeEmails()">Run Agentic AI Router</button>
+      </div>
+      <p style="color: var(--text-dim); margin-bottom: 1rem; font-size: 0.9rem;">
+        Incoming support emails waiting to be classified and routed to the correct departments.
+      </p>
+      <div class="ticket-list" id="managerTicketList">
+        <!-- Rendered via JS -->
+      </div>
     </div>
   </div>
 
-  <!-- History Card -->
-  <div class="card">
-    <div class="card-title">&#128218; Classification History</div>
-    <div id="historyList"><p style="color:var(--text-dim);font-size:.85rem">No tickets classified yet.</p></div>
+  <!-- DEPARTMENT DASHBOARD -->
+  <div id="departmentDashboard">
+    <div class="card">
+      <div class="card-title">
+        <span>&#128203; Department Queue</span>
+        <button class="btn btn-primary" onclick="loadDepartmentQueue()" style="padding: 0.4rem 1rem; font-size: 0.8rem;">Refresh</button>
+      </div>
+      <p style="color: var(--text-dim); margin-bottom: 1rem; font-size: 0.9rem;">
+        Tickets routed to your department by the Agentic AI. Sorted by highest priority.
+      </p>
+      <div class="ticket-list" id="deptTicketList">
+        <!-- Rendered via JS -->
+      </div>
+    </div>
   </div>
+
 </div>
 
 <script type="module">
 // --- Firebase Authentication Setup ---
-// IMPORTANT: Replace this config with your actual Firebase project configuration from the Firebase Console.
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-app.js";
 import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } 
   from "https://www.gstatic.com/firebasejs/10.8.1/firebase-auth.js";
@@ -198,20 +155,48 @@ const firebaseConfig = {
   appId: "1:545051553463:android:f4452eaec9a02fff312732"
 };
 
-// Initialize Firebase
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
+const API_URL = 'http://127.0.0.1:5000';
+window.currentRole = '';
 
 // Auth state observer
 onAuthStateChanged(auth, (user) => {
   if (user) {
     document.getElementById('loginOverlay').style.display = 'none';
     document.getElementById('mainApp').style.display = 'block';
-    document.getElementById('loggedUser').innerText = user.email;
     document.getElementById('loginError').style.display = 'none';
+    
+    // Determine Role based on Email
+    const email = user.email.toLowerCase();
+    
+    if (email === 'shreya.tech28@gmail.com') {
+      // MANAGER
+      window.currentRole = 'manager';
+      document.getElementById('loggedUser').innerText = 'Manager (' + email + ')';
+      document.getElementById('managerDashboard').style.display = 'block';
+      document.getElementById('departmentDashboard').style.display = 'none';
+      loadManagerInbox();
+    } else {
+      // DEPARTMENT (Parse email prefix, e.g. hr@... -> HR Team)
+      let deptName = 'General Support Queue — Manual Review Required';
+      if (email.includes('hr')) deptName = 'HR & Payroll Team';
+      else if (email.includes('it')) deptName = 'IT Web Services Team';
+      else if (email.includes('finance')) deptName = 'Finance & Accounts Team';
+      else if (email.includes('procurement')) deptName = 'Procurement Team';
+      else if (email.includes('inventory') || email.includes('store')) deptName = 'Inventory / Stores Team';
+      else if (email.includes('sales')) deptName = 'Fabric Domestic Sales Team';
+      
+      window.currentRole = deptName;
+      document.getElementById('loggedUser').innerText = deptName + ' (' + email + ')';
+      document.getElementById('managerDashboard').style.display = 'none';
+      document.getElementById('departmentDashboard').style.display = 'block';
+      loadDepartmentQueue();
+    }
   } else {
     document.getElementById('loginOverlay').style.display = 'flex';
     document.getElementById('mainApp').style.display = 'none';
+    window.currentRole = '';
   }
 });
 
@@ -219,16 +204,13 @@ window.login = function() {
   const email = document.getElementById('username').value;
   const pass = document.getElementById('password').value;
   if (!email || !pass) {
-    const errorEl = document.getElementById('loginError');
-    errorEl.innerText = 'Please enter email and password.';
-    errorEl.style.display = 'block';
+    document.getElementById('loginError').style.display = 'block';
     return;
   }
   signInWithEmailAndPassword(auth, email, pass)
     .catch((error) => {
-      const errorEl = document.getElementById('loginError');
-      errorEl.innerText = error.message;
-      errorEl.style.display = 'block';
+      document.getElementById('loginError').innerText = error.message;
+      document.getElementById('loginError').style.display = 'block';
     });
 }
 
@@ -239,103 +221,88 @@ window.logout = function() {
   });
 }
 
-// Allow Enter key to login
 document.getElementById('password').addEventListener('keyup', function(e) {
     if (e.key === 'Enter') window.login();
 });
 
-// --- App Logic ---
-const API_URL = 'http://127.0.0.1:5000';
-const SAMPLES = [
-  "PO approval is stuck in pending for the last 3 days",
-  "QC inspection report not generating for batch #4421",
-  "Payroll salary calculation shows wrong overtime amount",
-  "System is completely down, nobody can access ERP"
-];
-let totalClassified = 0, totalTime = 0, sampleIdx = 0;
+// --- Dashboard Logic ---
 
-window.loadSample = function(){
-  document.getElementById('ticketInput').value = SAMPLES[sampleIdx % SAMPLES.length];
-  sampleIdx++;
-}
-window.clearAll = function(){
-  document.getElementById('ticketInput').value = '';
-  document.getElementById('resultsCard').style.display = 'none';
-  setStatus('','');
-  resetPipeline();
-}
-function setStatus(msg, type){
-  const el = document.getElementById('statusBar');
-  el.textContent = msg; el.className = 'status' + (type ? ' '+type : '');
-  el.style.display = msg ? 'block' : 'none';
-}
-function resetPipeline(){
-  for(let i=1;i<=5;i++) document.getElementById('step'+i).classList.remove('active');
-}
-async function animatePipeline(){
-  resetPipeline();
-  for(let i=1;i<=5;i++){
-    document.getElementById('step'+i).classList.add('active');
-    await new Promise(r=>setTimeout(r,200));
-  }
-}
-
-window.classifyTicket = async function(){
-  const text = document.getElementById('ticketInput').value.trim();
-  if(!text){setStatus('Please enter a ticket description.','error');return;}
-
-  const btn = document.getElementById('classifyBtn');
-  btn.disabled = true; btn.textContent = 'Classifying...';
-  setStatus('Sending to model...','info');
-  animatePipeline();
-
-  const t0 = performance.now();
-  try{
-    const res = await fetch(API_URL+'/predict',{
-      method:'POST',headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({ticket_text:text})
+window.loadManagerInbox = async function() {
+  const list = document.getElementById('managerTicketList');
+  list.innerHTML = '<p>Loading inbox...</p>';
+  try {
+    const res = await fetch(API_URL + '/manager/inbox');
+    const emails = await res.json();
+    
+    list.innerHTML = '';
+    let count = 0;
+    emails.forEach(email => {
+      if (email.status === 'unread') {
+        count++;
+        list.innerHTML += `
+          <div class="ticket-item">
+            <div class="ticket-info">
+              <h4>${email.subject}</h4>
+              <p>${email.body}</p>
+              <p style="margin-top: 0.5rem; font-size: 0.8rem; color: var(--accent2);">From: ${email.from}</p>
+            </div>
+          </div>
+        `;
+      }
     });
-    const data = await res.json();
-    const elapsed = ((performance.now()-t0)/1000).toFixed(2);
-
-    if(data.error){setStatus(data.error,'error');return;}
-
-    // Show results
-    document.getElementById('resModule').textContent = data.ticket_category;
-    const prioEl = document.getElementById('resPriority');
-    prioEl.innerHTML = `<span class="priority-badge priority-${data.ticket_priority}">${data.ticket_priority}</span>`;
-    document.getElementById('resRouting').textContent = data.routing_suggestion;
-    document.getElementById('resTime').textContent = elapsed + 's';
-    document.getElementById('resultsCard').style.display = 'block';
-    setStatus('','');
-
-    totalClassified++; totalTime += parseFloat(elapsed);
-    document.getElementById('statTotal').textContent = totalClassified;
-    document.getElementById('statAvgTime').textContent = (totalTime/totalClassified).toFixed(2)+'s';
-
-    addHistory(text, data.ticket_category, data.ticket_priority, data.routing_suggestion);
-  }catch(e){
-    setStatus('API unreachable. Start the server: python api_prototype.py','error');
-    resetPipeline();
-  }finally{
-    btn.disabled = false; btn.textContent = 'Classify Ticket';
+    if (count === 0) list.innerHTML = '<p style="color: var(--success)">&#10004; Inbox zero! All tickets have been routed.</p>';
+  } catch(e) {
+    list.innerHTML = `<p style="color: var(--danger)">Error connecting to API. Make sure api_prototype.py is running.</p>`;
   }
 }
 
-function addHistory(text, module, priority, routing){
-  const list = document.getElementById('historyList');
-  if(totalClassified===1) list.innerHTML='';
-  const div = document.createElement('div');
-  div.className='history-item';
-  div.innerHTML=`
-    <div class="history-text">${text}</div>
-    <div class="history-tags">
-      <span class="tag">${module}</span>
-      <span class="priority-badge priority-${priority}" style="font-size:.7rem">${priority}</span>
-      <span class="tag">${routing}</span>
-    </div>`;
-  list.prepend(div);
+window.routeEmails = async function() {
+  const list = document.getElementById('managerTicketList');
+  list.innerHTML = '<p>Agentic AI is analyzing and routing emails...</p>';
+  try {
+    const res = await fetch(API_URL + '/manager/route_all', {method: 'POST'});
+    const data = await res.json();
+    alert(data.message);
+    loadManagerInbox();
+  } catch(e) {
+    alert("Failed to route emails. API not reachable.");
+    loadManagerInbox();
+  }
 }
+
+window.loadDepartmentQueue = async function() {
+  const list = document.getElementById('deptTicketList');
+  list.innerHTML = '<p>Loading queue...</p>';
+  try {
+    const res = await fetch(API_URL + '/department/inbox?dept=' + encodeURIComponent(currentRole));
+    const tickets = await res.json();
+    
+    list.innerHTML = '';
+    if (tickets.length === 0) {
+      list.innerHTML = '<p style="color: var(--success)">&#10004; Queue empty! No pending tickets for your department.</p>';
+      return;
+    }
+    
+    tickets.forEach(ticket => {
+      list.innerHTML += `
+        <div class="ticket-item">
+          <div class="ticket-info">
+            <h4>${ticket.subject}</h4>
+            <p>${ticket.body}</p>
+            <p style="margin-top: 0.5rem; font-size: 0.8rem; color: var(--accent2);">From: ${ticket.from}</p>
+          </div>
+          <div class="ticket-meta">
+            <div style="font-size: 0.8rem; color: var(--text-dim);">${ticket.predicted_module}</div>
+            <span class="priority-badge priority-${ticket.priority}">${ticket.priority}</span>
+          </div>
+        </div>
+      `;
+    });
+  } catch(e) {
+    list.innerHTML = `<p style="color: var(--danger)">Error connecting to API.</p>`;
+  }
+}
+
 </script>
 </body>
 </html>
